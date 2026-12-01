@@ -13,4 +13,4 @@ Estudante de **Jogos Digitais na UFPB** e assistente comercial e de TI. Desenvol
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/pedro-miguel-de-carvalho-pontes) · pcpontes.dev@gmail.com
+[LinkedIn](https://www.linkedin.com/in/pedro-miguel-de-carvalho-pontes-77b48442b/) · pcpontes.dev@gmail.com
